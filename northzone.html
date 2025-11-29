@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments Explorer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/eastzone.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Historical Monuments</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <!-- Zones Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="zonesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Zones
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="zonesDropdown">
+                            <li><a class="dropdown-item" href="northzone.html">North Zone</a></li>
+                            <li><a class="dropdown-item" href="Eastzone.html">East Zone</a></li>
+                            <li><a class="dropdown-item" href="westzone.html">West Zone</a></li>
+                            <li><a class="dropdown-item" href="southzone.html">South Zone</a></li>
+                            <li><a class="dropdown-item" href="#pakistan-monuments">Pakistan Zone</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="Wonders.html">Wonders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <br><br><br><br><br><br>
+
+    <!-- Main Cards -->
+    <main>
+        <!-- East Zone -->
+        <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-east">North Zone</span></h3>
+
+        <div class="row g-4 mb-5">
+            <!-- The blue mosque of turkey -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/The blue mosque of turkey.jpg" alt="The blue mosque of turkey"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">The Blue Mosque of Turkey</h5>
+                        <p class="card-text">The Blue Mosque, officially the Sultan Ahmed Mosque
+                            (Turkish: Sultanahmet Camii), is an Ottoman-era historical imperial
+                            mosque located in Istanbul, Turkey.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('The Blue Mosque of Turkey', 'The mosque has a classical Ottoman layout with a central dome surrounded by four semi-domes over the prayer hall. It is fronted by a large courtyard and flanked by six minarets.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('The Blue Mosque of Turkey')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Forbidden City  -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/the forbidden city of china.jpg" alt="The Forbidden City"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">The Forbidden City </h5>
+                        <p class="card-text">The Forbidden City is the imperial palace complex in the center of the
+                            Imperial City in
+                            Beijing, China. It was the residence of 24 Ming and Qing dynasty
+                            Emperors, and the center of political power in China for over 500
+                            years from 1420 to 1924.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('The Forbidden City of China', 'The Forbidden City was constructed from 1406 to 1420, and was the imperial palace and winter residence of the Emperor of China from the Ming dynasty (since the Yongle Emperor) to the end of the Qing dynasty, between 1420 and 1924.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('The Forbidden City of China')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Neuschwanstein Castle - Germany -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Neuschwanstein Castle.jpg" alt="Neuschwanstein Castle"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Neuschwanstein Castle</h5>
+                        <p class="card-text">A 19th-century fairy-tale castle in Bavaria, Germany, known for its
+                            picturesque architecture and inspiration for Disney’s Sleeping Beauty Castle.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Neuschwanstein Castle', 'Neuschwanstein Castle is a 19th-century Romanesque Revival palace built by King Ludwig II in Bavaria, Germany.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Neuschwanstein Castle')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <!-- the Colosseum -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/the colosseum.jpg" alt="The Colosseum "
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">The Colosseum</h5>
+                            <p class="card-text">The Colosseum, ultimately from Ancient Greek word
+                                "kolossos" meaning a large statue or giant
+                                is an elliptical amphitheatre in the centre of the
+                                city of Rome, Italy, just east of the Roman Forum.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('The Colosseum', 'It is the largest ancient amphitheatre ever built, and is the largest standing amphitheatre in the world. Construction began under the Emperor Vespasian ')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('The Colosseum')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shwedagon Pagoda -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Shwedagon Pagoda.jpg" alt="Shwedagon Pagoda"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Shwedagon Pagoda</h5>
+                            <p class="card-text">The Shwedagon is the most sacred Buddhist pagoda
+                                in Myanmar, as it is believed to contain relics of the four previous
+                                Buddhas of the present kalpa. These relics include the staff of
+                                Kakusandha, the water filter of Koṇāgamana, a piece of the robe
+                                of Kassapa, and eight strands of hair from the head of Gautama.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Shwedagon Pagoda','Legend holds that the Shwedagon Pagoda was constructed more than 2,500 years ago — while the Buddha was still alive — which would make it the oldest Buddhist stupa in the world.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Shwedagon Pagoda')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mosque–Cathedral of Córdoba -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Mosque–Cathedral of Córdoba 1.jpg" alt="Mosque Cathedral of Córdoba"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Mosque Cathedral of Córdoba</h5>
+                            <p class="card-text">According to traditional accounts a Visigothic church,
+                                the Catholic Christian Basilica of Vincent of Saragossa, originally
+                                stood on the site of the current Mosque-Cathedral, although this has
+                                been a matter of scholarly debate</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Mosque Cathedral of Córdoba', 'The Great Mosque was constructed in 785 on the orders of Abd al-Rahman I, founder of the Islamic Umayyad Emirate of Córdoba.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Mosque Cathedral of Córdoba')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <!-- Angkor Wat - Cambodia -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/Angkor Wat.jpg" alt="Angkor Wat"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Angkor Wat</h5>
+                                <p class="card-text">A massive temple complex in Cambodia, originally Hindu, later
+                                    Buddhist,
+                                    known for its grandeur and intricate bas-reliefs.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Angkor Wat', 'Angkor Wat is a famous temple complex in Cambodia, initially built as a Hindu temple, later converted to a Buddhist temple.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Angkor Wat')"><i class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Al-Aqsa Mosque  -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/al-aqsa mosque.jpg" alt="Al-Aqsa Mosque"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Al-Aqsa Mosque</h5>
+                                <p class="card-text">The Aqsa Mosque,also known as the Qibli Mosque or
+                                    Qibli Chapel,is the main congregational mosque or prayer hall in
+                                    the Al-Aqsa mosque compound in the Old City of Jerusalem.
+                                    In some sources the building is also named al-Masjid al-Aqṣā,
+                                    but this name primarily applies to the whole compound in
+                                    which the building sits, which is itself also known as
+                                    "Al-Aqsa Mosque".</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Al-Aqsa Mosque', 'According to Islamic tradition, a small prayer hall (musalla), what would later become the Al-Aqsa Mosque, was built by Umar, the second caliph of the Rashidun Caliphate.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Al-Aqsa Mosque')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Saint Basil's Cathedral -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/Saint Basil’s Cathedral.jpg" alt="Saint Basil's Cathedral"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Saint Basil's Cathedral</h5>
+                                <p class="card-text">The Cathedral of Vasily the Blessed,known in
+                                    English as Saint Basil's Cathedral, is an Orthodox church in
+                                    Red Square of Moscow, and is one of the most popular
+                                    cultural symbols of Russia.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Saint Basil', 'The building, now a museum, is officially known as the Cathedral of the Intercession of the Most Holy Theotokos on the Moat, or Pokrovsky Cathedral.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Saint Basil')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h4 class="mb-3" id="siteTitleFooter">Historical Monuments</h4>
+          <p id="siteTagline">Explore the World's Greatest Heritage</p>
+          <div class="social-links mt-3"><a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-twitter"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-instagram"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Home</a></li>
+            <li class="mb-2"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About</a>
+            </li>
+            <li class="mb-2"><a href="#zones" style="color: rgba(255,255,255,0.7); text-decoration: none;">Zones</a>
+            </li>
+            <li class="mb-2"><a href="gallery.html"
+                style="color: rgba(255,255,255,0.7); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>karachi,Pakistan</p>
+          <p><i class="fas fa-phone me-2"></i> 03178564324</p>
+          <p><i class="fas fa-envelope me-2"></i> ayeshariyaz2506e@aptechgdn.net</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center py-3">
+        <p class="mb-0" id="footerText">© 2024 Historical Monuments. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll to Top Button --> <button id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"> <i
+            class="fas fa-arrow-up"></i> </button>
+    <!-- Monument Details Modal -->
+    <div class="modal fade" id="monumentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="monumentModalTitle"></h5><button type="button"
+                        class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="monumentModalBody"></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div><!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="lightbox-close" onclick="closeLightbox()">×</span>
+        <div id="lightboxContent"></div>
+    </div><!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/eastzone.js"></script>
+</body>
+
+</html>

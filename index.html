@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments Explorer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome cdn-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Historical Monuments</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <!-- Zones Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="zonesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Zones
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="zonesDropdown">
+                            <li><a class="dropdown-item" href="northzone.html">North Zone</a></li>
+                            <li><a class="dropdown-item" href="Eastzone.html">East Zone</a></li>
+                            <li><a class="dropdown-item" href="westzone.html">West Zone</a></li>
+                            <li><a class="dropdown-item" href="southzone.html">South Zone</a></li>
+                            <li><a class="dropdown-item" href="pakistan.html">Pakistan Zone</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="Wonders.html">Wonders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Bootstrap Carousel -->
+    <section id="home">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="assets/images/banner5.jpg" class="d-block w-100" alt="Historical Monument 1"
+                        style="height:90vh; object-fit:cover;">
+                    <div class="carousel-caption d-md-block text-start">
+                        <h1 class="display-4">Explore Historical Monuments</h1>
+                        <p>Discover the Wonders of the Past</p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="assets/images/banner2.jpg" class="d-block w-100" alt="Historical Monument 2"
+                        style="height:90vh; object-fit:cover;">
+                    <div class="carousel-caption d-md-block text-start">
+                        <h1 class="display-4">Travel Through Time</h1>
+                        <p>Experience the Rich Heritage Around the World</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src="assets/images/slider2 (2).jpg" class="d-block w-100" alt="Historical Monument 3"
+                        style="height:90vh; object-fit:cover;">
+                    <div class="carousel-caption d-md-block text-start">
+                        <h1 class="display-4">Preserve Cultural Treasures</h1>
+                        <p>Learn, Explore, and Be Inspired by History</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <br><br><br><br><br>
+
+    <!-- About Section -->
+    <section id="about" class="bg-light">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" id="aboutHeading">About Our Project</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h3 class="mb-4">Preserving Heritage, Inspiring Future</h3>
+                    <p class="lead">Welcome to Historical Monuments Explorer, an educational platform dedicated to
+                        showcasing the world's most magnificent historical sites and cultural treasures.</p>
+                    <p>Our mission is to bring the rich history and architectural marvels of ancient civilizations to
+                        your fingertips. Through detailed information, stunning visuals, and interactive experiences, we
+                        aim to inspire appreciation for our shared human heritage.</p>
+                    <p>From the majestic pyramids of Egypt to the intricate temples of Asia, from medieval European
+                        castles to ancient American ruins, we cover monuments from every corner of the globe.</p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="ad-card"><i class="fas fa-bus"></i>
+                                <h5>Bus Tours</h5>
+                                <p>Comfortable guided tours to historical sites</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="ad-card"><i class="fas fa-plane"></i>
+                                <h5>Flight Packages</h5>
+                                <p>Exclusive travel deals to world monuments</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="ad-card"><i class="fas fa-hotel"></i>
+                                <h5>Accommodation</h5>
+                                <p>Stay near iconic landmarks</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="ad-card"><i class="fas fa-camera"></i>
+                                <h5>Photo Tours</h5>
+                                <p>Capture memories at historic sites</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br><br><br><br><br><br>
+
+    <!-- Zones Section -->
+    <section id="zones">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Historical Monuments by Zones</h2>
+
+            <!-- North Zone -->
+            <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-north">North Zone</span></h3>
+            <div class="row g-4 mb-5">
+                <!-- Stonehenge - England -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Stonehenge.jpg" alt="Stonehenge"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Stonehenge</h5>
+                            <p class="card-text">A prehistoric stone circle in Wiltshire, England, built around
+                                3000–2000 BCE, with astronomical and ceremonial significance.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Stonehenge', 'Stonehenge is a prehistoric monument in England, famous for its massive standing stones arranged in a circular formation.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Stonehenge')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Acropolis of Athens - Greece -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Acropolis of Athens.jpg" alt="Acropolis of Athens"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Acropolis of Athens</h5>
+                            <p class="card-text">An ancient citadel in Athens, Greece, featuring the Parthenon,
+                                symbolizing classical Greek architecture and culture.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Acropolis of Athens', 'The Acropolis is a historic citadel in Athens, Greece, known for its classical architecture and iconic Parthenon temple.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Acropolis of Athens')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Taj Mahal - India -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/taj mahal.jpg" alt="Taj Mahal"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Taj Mahal</h5>
+                            <p class="card-text">An ivory-white marble mausoleum in Agra, India, built by Mughal emperor
+                                Shah Jahan as a symbol of love.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Taj Mahal', 'The Taj Mahal is a marble mausoleum in Agra, India, built by Shah Jahan in memory of his wife Mumtaz Mahal.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Taj Mahal')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- South Zone -->
+            <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-south">South Zone</span></h3>
+            <div class="row g-4 mb-5">
+                <!-- Christ the Redeemer - Brazil -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/christ the redeemer.jpeg" alt="Christ the Redeemer"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Christ the Redeemer</h5>
+                            <p class="card-text">A monumental Art Deco statue of Jesus Christ in Rio de Janeiro, Brazil,
+                                symbolizing peace and Christianity.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Christ the Redeemer', 'Christ the Redeemer is an iconic statue of Jesus in Rio de Janeiro, Brazil, overlooking the city from Corcovado Mountain.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Christ the Redeemer')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hampi Ruins - India -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/humpi ruins 1.jpg" alt="Hampi Ruins"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Hampi Ruins</h5>
+                            <p class="card-text">Ancient village in Karnataka, India, famous for the ruins of the
+                                Vijayanagara Empire.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Hampi Ruins', 'Hampi is an ancient village in Karnataka, India, with historic temples and ruins of the Vijayanagara Empire.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Hampi Ruins')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Moai Statues - Chile -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Moai Statues.jpg" alt="Moai Statues"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Moai Statues</h5>
+                            <p class="card-text">Monolithic human figures carved by the Rapa Nui people on Easter
+                                Island, Chile.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Moai Statues', 'Moai statues are giant stone sculptures located on Easter Island, Chile, created by the Rapa Nui people.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Moai Statues')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- East Zone -->
+            <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-east">East Zone</span></h3>
+            <div class="row g-4 mb-5">
+                <!-- Angkor Wat - Cambodia -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Angkor Wat.jpg" alt="Angkor Wat"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Angkor Wat</h5>
+                            <p class="card-text">A massive temple complex in Cambodia, originally Hindu, later Buddhist,
+                                known for its grandeur and intricate bas-reliefs.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Angkor Wat', 'Angkor Wat is a famous temple complex in Cambodia, initially built as a Hindu temple, later converted to a Buddhist temple.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Angkor Wat')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Great Wall - China -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/great wall.jpg" alt="Great Wall"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Great Wall</h5>
+                            <p class="card-text">Fortifications stretching across northern China, built to protect
+                                against invasions.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Great Wall', 'The Great Wall is an extensive series of fortifications built along northern China for protection.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Great Wall')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Neuschwanstein Castle - Germany -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Neuschwanstein Castle.jpg" alt="Neuschwanstein Castle"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Neuschwanstein Castle</h5>
+                            <p class="card-text">A 19th-century fairy-tale castle in Bavaria, Germany, known for its
+                                picturesque architecture and inspiration for Disney’s Sleeping Beauty Castle.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Neuschwanstein Castle', 'Neuschwanstein Castle is a 19th-century Romanesque Revival palace built by King Ludwig II in Bavaria, Germany.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Neuschwanstein Castle')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- West Zone -->
+                <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-west">West Zone</span></h3>
+                <div class="row g-4">
+                    <!-- Pyramids of Giza - Egypt -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/pyrimids.jpg" alt="Pyramids of Giza"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Pyramids of Giza</h5>
+                                <p class="card-text">Ancient pyramid structures near Cairo, Egypt, serving as tombs for
+                                    pharaohs.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Pyramids of Giza', 'The Pyramids of Giza in Egypt are ancient tombs built for pharaohs, known worldwide as wonders of the ancient world.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Pyramids of Giza')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Machu Picchu - Peru -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/machu pichu.png" alt="Machu Picchu"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Machu Picchu</h5>
+                                <p class="card-text">An ancient Incan citadel located in the Andes Mountains of Peru,
+                                    renowned for its sophisticated dry-stone construction and panoramic views.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Machu Picchu', 'Machu Picchu is a 15th-century Incan citadel in Peru, famous for its remarkable stonework and scenic mountain location.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Machu Picchu')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Petra - Jordan -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/petra.jpg" alt="Petra"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Petra</h5>
+                                <p class="card-text">Historical city in southern Jordan, famous for rock-cut
+                                    architecture and archaeological significance.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Petra', 'Petra is a famous archaeological site in Jordan, known for its rock-cut architecture.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Petra')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Pakistan Monuments Section -->
+    <section id="pakistan-monuments" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Famous Monuments of Pakistan</h2>
+            <div class="row g-4">
+
+                <!-- Lahore Fort -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Lahore Fort.jpg" alt="Lahore Fort"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lahore Fort</h5>
+                            <p class="card-text">A UNESCO World Heritage Site in Lahore, Pakistan, rich in Mughal
+                                architecture and history.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Lahore Fort', 'The Lahore Fort is a historic fort in Lahore, Pakistan...')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Lahore Fort')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badshahi Mosque -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/badshahi mosque.jpg" alt="Badshahi Mosque"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Badshahi Mosque</h5>
+                            <p class="card-text">A majestic 17th-century mosque in Lahore, Pakistan, known for its
+                                Mughal architecture.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Badshahi Mosque', 'The Badshahi Mosque is one of the largest mosques in the world...')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Badshahi Mosque')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mohenjo-Daro -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Mohenjo-Daro.jpg" alt="Mohenjo-Daro"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Mohenjo-Daro</h5>
+                            <p class="card-text">An ancient Indus Valley Civilization city in Sindh, Pakistan, over
+                                4,000 years old.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Mohenjo-Daro', 'Mohenjo-Daro is an ancient city of the Indus Valley Civilization...')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Mohenjo-Daro')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Seven Wonders Section -->
+    <section id="wonders" class="bg-light">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Seven Wonders of the World</h2>
+
+            <div class="row g-4">
+
+                <!-- 1. Great Wall of China -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/great wall of china.jpg" alt="Great Wall of China"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Great Wall of China</h5>
+                            <p class="card-text">Ancient fortification in China, stretching over 13,000 miles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Petra -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/petra.jpg" alt="Petra"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Petra</h5>
+                            <p class="card-text">Archaeological city in Jordan, famous for rock-cut architecture.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Christ the Redeemer -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/christ the redeemer.jpeg" alt="Christ the Redeemer"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Christ the Redeemer</h5>
+                            <p class="card-text">Art Deco statue of Jesus Christ in Rio de Janeiro, Brazil.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Machu Picchu -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="300">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/machu pichu.png" alt="Machu Picchu"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Machu Picchu</h5>
+                            <p class="card-text">15th-century Inca citadel in the Andes Mountains of Peru.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Chichen Itza -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="400">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/Chichen Itza.jpg" alt="Chichen Itza"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Chichen Itza</h5>
+                            <p class="card-text">Large pre-Columbian archaeological site in Mexico.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Colosseum -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="500">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/colosseum.jpg" alt="Colosseum"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Colosseum</h5>
+                            <p class="card-text">Oval amphitheatre in the centre of Rome, Italy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Taj Mahal -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="600">
+                    <div class="card monument-card">
+                        <div style="height: 200px; width: 100%; overflow: hidden; border-radius: 8px;">
+                            <img src="assets/images/Taj Mahal2.png" alt="Taj Mahal"
+                                style="height: 100%; width: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Taj Mahal</h5>
+                            <p class="card-text">Ivory-white marble mausoleum in Agra, India.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Photo Gallery</h2>
+
+            <div class="gallery-grid">
+
+                <!-- Gallery Image 1 -->
+                <div class="gallery-item" data-aos="zoom-in">
+                    <a href="assets/images/image1.jpg" target="_blank">
+                        <img src="assets/images/image1.jpg" alt="Gallery Image 1"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+
+
+                <!-- Gallery Image 2 -->
+                <div class="gallery-item" data-aos="zoom-in">
+                    <a href="assets/images/image2.jpg" target="_blank">
+                        <img src="assets/images/image2.jpg" alt="Gallery Image 2"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                        </a>
+                </div>
+
+                <!-- Gallery Image 3 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <a href="assets/images/pexels-axp-photography-500641970-18934707.jpg" target="_blank">
+                        <img src="assets/images/pexels-axp-photography-500641970-18934707.jpg" alt="Gallery Image 3"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+
+
+                <!-- Gallery Image 4 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <a href="assets/images/pexels-pramodtiwari-33797757.jpg" target="_blank">
+                        <img src="assets/images/pexels-pramodtiwari-33797757.jpg" alt="Gallery Image 4"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+
+
+                <!-- Gallery Image 5 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <a href="assets/images/image5.jpg" target="_blank">
+                        <img src="assets/images/image5.jpg" alt="Gallery Image 5"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+
+
+                <!-- Gallery Image 6 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <a href="assets/images/pexels-diego-f-parra-33199-15177976.jpg" target="_blank">
+                        <img src="assets/images/pexels-diego-f-parra-33199-15177976.jpg" alt="Gallery Image 5"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+
+
+                <!-- Gallery Image 7 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <a href="assets/images/pexels-javon-swaby-197616-2797526.jpg" target="_blank">
+                        <img src="assets/images/pexels-javon-swaby-197616-2797526.jpg" alt="Gallery Image 5"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+                <!-- Gallery Image 8 -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <a href="assets/images/image6.jpg" target="_blank">
+                        <img src="assets/images/image6.jpg" alt="Gallery Image 6"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </a>
+                </div>
+             </div>  
+            </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Contact Section -->
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" id="contactHeading">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form" data-aos="fade-up">
+                        <form id="contactForm">
+                            <div class="mb-3"><label for="name" class="form-label">Your Name</label> <input type="text"
+                                    class="form-control" id="name" required>
+                            </div>
+                            <div class="mb-3"><label for="email" class="form-label">Email Address</label> <input
+                                    type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3"><label for="subject" class="form-label">Subject</label> <input type="text"
+                                    class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3"><label for="message" class="form-label">Message</label> <textarea
+                                    class="form-control" id="message" rows="5" required></textarea>
+                            </div><button type="submit" class="btn btn-primary btn-lg w-100"> Send Message <i
+                                    class="fas fa-paper-plane ms-2"></i> </button>
+                        </form>
+                        <div id="contactSuccess" class="alert alert-success mt-3" style="display: none;">
+                            Thank you! Your message has been sent successfully.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Feedback Section -->
+    <section id="feedback">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Share Your Feedback</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form" data-aos="fade-up">
+                        <form id="feedbackForm">
+                            <div class="mb-3"><label for="feedbackName" class="form-label">Your Name</label> <input
+                                    type="text" class="form-control" id="feedbackName" required>
+                            </div>
+                            <div class="mb-3"><label for="feedbackEmail" class="form-label">Email Address</label> <input
+                                    type="email" class="form-control" id="feedbackEmail" required>
+                            </div>
+                            <div class="mb-3"><label for="rating" class="form-label">Rate Your Experience</label>
+                                <select class="form-select" id="rating" required>
+                                    <option value="">Choose rating...</option>
+                                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                                    <option value="4">⭐⭐⭐⭐ Very Good</option>
+                                    <option value="3">⭐⭐⭐ Good</option>
+                                    <option value="2">⭐⭐ Fair</option>
+                                    <option value="1">⭐ Poor</option>
+                                </select>
+                            </div>
+                            <div class="mb-3"><label for="feedbackMessage" class="form-label">Your Feedback</label>
+                                <textarea class="form-control" id="feedbackMessage" rows="5" required></textarea>
+                            </div><button type="submit" class="btn btn-primary btn-lg w-100"> Submit Feedback <i
+                                    class="fas fa-heart ms-2"></i> </button>
+                        </form>
+                        <div id="feedbackSuccess" class="alert alert-success mt-3" style="display: none;">
+                            Thank you for your valuable feedback!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Site Map Section -->
+    <section id="sitemap" class="sitemap-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Site Map</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+                    <div class="sitemap-card"><i class="fas fa-home"></i>
+                        <h5><a href="#home">Home</a></h5>
+                        <p>Main landing page</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="sitemap-card"><i class="fas fa-info-circle"></i>
+                        <h5><a href="about.html">About Us</a></h5>
+                        <p>Project information</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="sitemap-card"><i class="fas fa-map-marked-alt"></i>
+                        <h5><a href="#zones">Zones</a></h5>
+                        <p>Regional monuments</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="sitemap-card"><i class="fas fa-star"></i>
+                        <h5><a href="Wonders.html">World Wonders</a></h5>
+                        <p>Seven wonders</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="sitemap-card"><i class="fas fa-images"></i>
+                        <h5><a href="gallery.html">Gallery</a></h5>
+                        <p>Photo collection</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="sitemap-card"><i class="fas fa-envelope"></i>
+                        <h5><a href="contact.html">Contact</a></h5>
+                        <p>Get in touch</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="sitemap-card"><i class="fas fa-comment-dots"></i>
+                        <h5><a href="feedback.html">Feedback</a></h5>
+                        <p>Share your thoughts</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="sitemap-card"><i class="fas fa-sitemap"></i>
+                        <h5><a href="sitemap.html">Site Map</a></h5>
+                        <p>Navigation guide</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br><br><br><br><br><br>
+    <!-- Footer -->
+   <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h4 class="mb-3" id="siteTitleFooter">Historical Monuments</h4>
+          <p id="siteTagline">Explore the World's Greatest Heritage</p>
+          <div class="social-links mt-3"><a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-twitter"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-instagram"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#home" style="color: rgba(255,255,255,0.7); text-decoration: none;">Home</a></li>
+            <li class="mb-2"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About</a>
+            </li>
+            <li class="mb-2"><a href="#zones" style="color: rgba(255,255,255,0.7); text-decoration: none;">Zones</a>
+            </li>
+            <li class="mb-2"><a href="gallery.html"
+                style="color: rgba(255,255,255,0.7); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>karachi,Pakistan</p>
+          <p><i class="fas fa-phone me-2"></i> 03178564324</p>
+          <p><i class="fas fa-envelope me-2"></i> ayeshariyaz2506e@aptechgdn.net</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center py-3">
+        <p class="mb-0" id="footerText">© 2024 Historical Monuments. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"> <i class="fas fa-arrow-up"></i>
+    </button>
+    <!-- Monument Details Modal -->
+    <div class="modal fade" id="monumentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="monumentModalTitle"></h5><button type="button"
+                        class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="monumentModalBody"></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="lightbox-close" onclick="closeLightbox()">×</span>
+        <div id="lightboxContent"></div>
+    </div>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/js.js"></script>
+</body>
+
+</html>

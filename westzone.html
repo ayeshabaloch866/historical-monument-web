@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments Explorer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/eastzone.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Historical Monuments</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <!-- Zones Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="zonesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Zones
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="zonesDropdown">
+                            <li><a class="dropdown-item" href="northzone.html">North Zone</a></li>
+                            <li><a class="dropdown-item" href="Eastzone.html">East Zone</a></li>
+                            <li><a class="dropdown-item" href="westzone.html">West Zone</a></li>
+                            <li><a class="dropdown-item" href="southzone.html">South Zone</a></li>
+                            <li><a class="dropdown-item" href="#pakistan-monuments">Pakistan Zone</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="Wonders.html">Wonders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br><br><br><br><br><br>
+
+    <!-- Main Cards -->
+    <main>
+        <!-- East Zone -->
+        <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-east">West Zone</span></h3>
+
+        <div class="row g-4 mb-5">
+            <!-- Eiffel Tower  -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Eiffel Tower – France.jpg" alt="Eiffel Tower"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Eiffel Tower</h5>
+                        <p class="card-text">Locally nicknamed "La dame de fer"
+                            (French for "Iron Lady"), it was constructed as the
+                            centrepiece of the 1889 World's Fair, and to crown the
+                            centennial anniversary of the French Revolution.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Eiffel Tower', ' The Eiffel Tower is the most visited monument with an entrance fee in the world:6.91 million people ascended it in 2015.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Eiffel Tower')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parthenon -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Acropolis & Parthenon – Greece.jpg" alt="Parthenon "
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Parthenon</h5>
+                        <p class="card-text">The Parthenon was built in the 5th century BC in thanksgiving for the Greek
+                            victory over the Persian invaders during the Greco-Persian Wars</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Parthenon', 'Like most Greek temples, the Parthenon also served as the city treasury.Construction started in 447 BC when the Delian League was at the peak of its power.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Parthenon')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Pyramids of Giza - Egypt -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/pyrimids.jpg" alt="Pyramids of Giza"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Pyramids of Giza</h5>
+                        <p class="card-text">The Great Pyramid of Giza[a] is the largest Egyptian
+                            pyramid. It served as the tomb of pharaoh Khufu ("Cheops"),
+                            who ruled during the Fourth Dynasty of the Old Kingdom.
+                            Built c.2600 BC over a period of about 26 years</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Pyramids of Giza', 'The Pyramids of Giza in Egypt are ancient tombs built for pharaohs, known worldwide as wonders of the ancient world.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Pyramids of Giza')"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <!-- Statue of Liberty -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Statue of Liberty.jpg" alt="Statue of Liberty"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Statue of Liberty</h5>
+                            <p class="card-text">The Statue of Liberty (Liberty Enlightening the World;
+                                French: La Liberté éclairant le monde)
+                                is a colossal neoclassical sculpture of a robed and crowned
+                                female on Liberty Island in New York Harbor, within New York City.
+                                The copper-clad statue, a gift to the United States from the people
+                                of France</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Statue of Liberty', 'The statue is a figure of a classically draped woman,likely inspired by the Roman goddess of liberty, Libertas.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Statue of Liberty')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mount Rushmore -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/Mount Rushmore – USA.jpg" alt="Mount Rushmore"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Mount Rushmore</h5>
+                            <p class="card-text">Mount Rushmore National Memorial is a massive sculpture
+                                carved into the granite face of Mount Rushmore in the Black Hills of South
+                                Dakota. It features 60-foot-tall heads of four U.S. presidents</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Mount Rushmore','George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln,respectively chosen to represent the nations foundation, expansion, development, and preservation')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Mount Rushmore')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Machu Picchu - Peru -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="assets/images/machu pichu.png" alt="Machu Picchu"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Machu Picchu</h5>
+                            <p class="card-text">An ancient Incan citadel located in the Andes Mountains of Peru,
+                                renowned for its sophisticated dry-stone construction and panoramic views.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Machu Picchu', 'Machu Picchu is a 15th-century Incan citadel in Peru, famous for its remarkable stonework and scenic mountain location.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Machu Picchu')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <!-- Christ the Redeemer -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/christ the redeemer.jpeg" alt="Christ the Redeemer"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Christ the Redeemer</h5>
+                                <p class="card-text">Christ the Redeemer is a massive statue of Jesus Christ
+                                    located atop Mount Corcovado in Rio de Janeiro, Brazil. It overlooks the
+                                    city and Guanabara Bay and is considered a symbol of peace, hope,
+                                    and Brazilian identity.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Christ the Redeemer', 'The statue is regularly struck by lightning; repairs are often needed.It was assembled on top of the mountain because transporting the massive pieces up the steep slopes was extremely difficult.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Christ the Redeemer')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Petra - Jordan  -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/petra.jpg" alt="Petra"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Petra</h5>
+                                <p class="card-text">Historical city in southern Jordan, famous for rock-cut
+                                    architecture and archaeological significance.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Petra', 'Petra is a famous archaeological site in Jordan, known for its rock-cut architecture.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Petra')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Teotihuacan -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/Teotihuacán.jpg" alt="Teotihuacan"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Teotihuacan</h5>
+                                <p class="card-text">Teotihuacan is known today as the site of many of the most
+                                    architecturally significant Mesoamerican pyramids built in the
+                                    pre-Columbian Americas, namely the Pyramid of the Sun and the Pyramid
+                                    of the Moon. </p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Teotihuacan', 'The city covered eight square miles (21 km2)  and 80 to 90 percent of the total population of the valley resided in Teotihuacan.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Teotihuacan')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h4 class="mb-3" id="siteTitleFooter">Historical Monuments</h4>
+          <p id="siteTagline">Explore the World's Greatest Heritage</p>
+          <div class="social-links mt-3"><a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-twitter"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-instagram"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Home</a></li>
+            <li class="mb-2"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About</a>
+            </li>
+            <li class="mb-2"><a href="#zones" style="color: rgba(255,255,255,0.7); text-decoration: none;">Zones</a>
+            </li>
+            <li class="mb-2"><a href="gallery.html"
+                style="color: rgba(255,255,255,0.7); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>karachi,Pakistan</p>
+          <p><i class="fas fa-phone me-2"></i> 03178564324</p>
+          <p><i class="fas fa-envelope me-2"></i> ayeshariyaz2506e@aptechgdn.net</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center py-3">
+        <p class="mb-0" id="footerText">© 2024 Historical Monuments. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll to Top Button --> <button id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"> <i
+            class="fas fa-arrow-up"></i> </button>
+    <!-- Monument Details Modal -->
+    <div class="modal fade" id="monumentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="monumentModalTitle"></h5><button type="button"
+                        class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="monumentModalBody"></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div><!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="lightbox-close" onclick="closeLightbox()">×</span>
+        <div id="lightboxContent"></div>
+    </div><!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/eastzone.js"></script>
+</body>
+
+</html>

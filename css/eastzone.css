@@ -1,0 +1,296 @@
+/* ========================
+   Root Variables
+======================== */
+:root {
+    --primary-gradient: linear-gradient(135deg, #cab6d9, #f0e1c2, #3a363c);
+    --card-gradient: linear-gradient(135deg, #e8def4, #f4ead8);
+    --button-gradient: linear-gradient(135deg, #c8b3e2, #e9d7b8);
+    --text-dark: #3f3b43;
+    --text-light: #2d2b32;
+    --accent-color: #b59f6b;
+    --hover-color: #bfa46f;
+    --body-bg: #ffffff;
+    --heading-color: #3a363c;
+}
+
+/* ========================
+   Global Styles
+======================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--body-bg);
+    color: var(--text-dark);
+}
+
+/* ========================
+   Navbar
+======================== */
+
+.navbar {
+    background: linear-gradient(135deg, #cab6d9, #f0e1c2, #3a363c);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #b59f6b;
+    font-size: 1.8rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .navbar-brand:hover {
+    color: #bfa46f;
+}
+
+.navbar .nav-link {
+    color: #0b0b0b;
+    margin-left: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease, 0.3s ease;
+    position: relative;
+}
+
+.navbar .nav-link:hover {
+    color: #ffecc7;
+    text-decoration: underline;
+}
+
+/* Dropdown */
+.navbar .dropdown-menu {
+    background: linear-gradient(135deg, #e8def4, #f4ead8);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    margin-top: 0.5rem;
+    min-width: 180px;
+}
+
+.navbar .dropdown-item {
+    color: #3f3b43;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navbar .dropdown-item:hover {
+    background: linear-gradient(135deg, #cab6d9, #f0e1c2);
+    /* Gradient hover effect */
+    color: #3a363c;
+}
+
+/* Active Link Highlight */
+.navbar .nav-item .active {
+    color: #b59f6b !important;
+}
+
+/* Mobile Navbar Toggler */
+.navbar .navbar-toggler {
+    border-color: #b59f6b;
+}
+
+.navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28211,175,103,1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .navbar-nav {
+        text-align: center;
+        margin-top: 1rem;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 0.5rem 0;
+    }
+
+    .navbar .dropdown-menu {
+        position: static;
+        float: none;
+        width: 100%;
+        box-shadow: none;
+    }
+}
+
+/* ========================
+   Cards
+======================== */
+.card.monument-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: var(--card-gradient);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card.monument-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card-body h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--heading-color);
+}
+
+.card-body p {
+    color: var(--text-dark);
+}
+
+/* ========================
+   Buttons
+======================== */
+.btn-primary {
+    background: var(--button-gradient);
+    border: none;
+    color: var(--text-light);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    animation: glowing 3s ease infinite;
+}
+
+.btn-primary:hover {
+    background-color: var(--hover-color);
+    color: var(--text-light);
+    animation: glowing 1.5s ease infinite alternate;
+}
+
+.btn-outline-primary {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--accent-color);
+    color: var(--text-light);
+}
+
+/* ========================
+   Gallery
+======================== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--card-gradient);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #cab6d9, #f0e1c2, #3a363c);
+    background-size: 400% 400%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* ========================
+   Footer
+======================== */
+footer {
+    background: var(--primary-gradient);
+    color: var(--text-light);
+    padding: 3rem 0;
+}
+
+footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--hover-color);
+}
+
+/* ========================
+   Scroll Button
+======================== */
+#scrollTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--accent-color);
+    color: var(--text-light);
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+#scrollTop:hover {
+    background-color: var(--hover-color);
+}
+
+/* ========================
+   Modals
+======================== */
+.modal-content {
+    border-radius: 12px;
+}
+
+.modal-header {
+    background: var(--primary-gradient);
+    color: var(--text-light);
+    border-bottom: none;
+}
+
+/* ========================
+   Responsive
+======================== */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+

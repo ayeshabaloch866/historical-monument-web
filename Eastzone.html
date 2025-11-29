@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments Explorer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/eastzone.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Historical Monuments</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <!-- Zones Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="zonesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Zones
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="zonesDropdown">
+                            <li><a class="dropdown-item" href="northzone.html">North Zone</a></li>
+                            <li><a class="dropdown-item" href="Eastzone.html">East Zone</a></li>
+                            <li><a class="dropdown-item" href="westzone.html">West Zone</a></li>
+                            <li><a class="dropdown-item" href="southzone.html">South Zone</a></li>
+                            <li><a class="dropdown-item" href="pakistan.html">Pakistan Zone</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="Wonders.html">Wonders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br><br><br><br><br><br>
+    <!-- Main Cards -->
+    <main>
+        <!-- North Zone -->
+        <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-east">East Zone</span></h3>
+
+        <div class="row g-4 mb-5">
+            <!-- Great Wall of China -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="./assets/images/great wall of china.jpg" alt=" Great Wall of China"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Great Wall of China</h5>
+                        <p class="card-text">The Great Wall of China (traditional Chinese: 萬里長城; simplified Chinese:
+                            万里长城; pinyin: Wànlǐ Chángchéng, literally "ten thousand li long wall") is a series of
+                            fortifications in China. They were built across the historical northern borders of ancient
+                            Chinese states and Imperial China as protection against various nomadic groups from the
+                            Eurasian Steppe. </p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Great Wall of China','The first walls date to the 7th century BC; these were joined together in the Qin dynasty.[4][5] Successive dynasties expanded the wall system; the best-known sections were built by the Ming dynasty (1368–1644).')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Great Wall of China')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gyeongbokgung -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="./assets/images/Gyeongbokgung Palace.jpg" alt="Gyeongbokgung"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Gyeongbokgung</h5>
+                        <p class="card-text">Gyeongbokgung means 'great blessings palace' Gyeongbokgung,is a former
+                            royal palace in
+                            Seoul, South Korea. Established in 1395, it was the first
+                            royal palace of the Joseon dynasty, and is now one of the
+                            most significant tourist attractions in the country.The palace was among the first landmarks
+                            to be established in Seoul.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Gyeongbokgung','The palace was among the first landmarks to be established in Seoul. It flourished under the 1418–1450 reign of Sejong the Great')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Gyeongbokgung')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!--Chaqchan Mosque  -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="./assets/images/Chaqchan Mosque.jpg" alt="Chaqchan Mosque "
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Chaqchan Mosque </h5>
+                        <p class="card-text">The Chaqchan Mosque,'The Miraculous Mosque'is a Sufi Noorbakshia mosque,
+                            located in the city of Khaplu, in the Gilgit-Baltistan region of northern Pakistan. Dating
+                            from 1370, the mosque is one of the oldest in the region, from the time when the area's
+                            populace converted en masse from Tibetan Buddhism to Islam.The mosque shares similar
+                            architecture. </p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Chaqchan Mosque ','According to some sources, the mosque was built by Mir Sayyid Ali Hamadani[6] while others say on the arrival of Sufi saint Syed Nurbakhsh from Kashmir to Baltistan, the local ruling Raja converted to Islam and commissioned the building of the mosque in 1370 CE.[7] However, the dating of the latter theory contradicts historical sources which suggest that the mosque was probably constructed more than two decades before the birth of Syed Nurbakhsh.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Chaqchan Mosque ')"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <!-- Agra Fort -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="./assets/images/Agra Fort.jpg" alt="Agra Fort "
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Agra Fort</h5>
+                            <p class="card-text">The Agra Fort,(Qila Agra) is a historical Mughal fort in the city of
+                                Agra, also known as Agra's Red Fort. Mughal emperor Humayun was crowned at this fort in
+                                1530. It was later renovated by the Mughal emperor Akbar from 1565 and the present-day
+                                structure was completed in 1573.It served as the main residence of the rulers of the
+                                Mughal dynasty until 1638, when the capital was shifted from Agra to Delhi</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Agra Fort','.Before being captured by the British, the last Indian rulers to have occupied it were the Marathas. In 1983, the Agra fort was inscribed as a UNESCO World Heritage Site because of its importance during Mughal rule.[2] It is about 2.5 kilometers (1.6 mi) northwest of its more famous sister monument, the Taj Mahal. The fort can be more accurately described as a walled city. It was later renovated by Shah Jahan. ')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Agra Fort')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fatehpur Sikri -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="./assets/images/Fatehpur Sikri.jpg" alt="Fatehpur Sikri"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Fatehpur Sikri</h5>
+                            <p class="card-text">Fatehpur Sikri ,is a town in the Agra
+                                District of Uttar Pradesh, India. Situated 35.7 kilometres
+                                (22.2 mi) from the district headquarters of Agra,Fatehpur
+                                Sikri itself was founded as the capital of the Mughal
+                                Empire in 1571 by Emperor Akbar, serving this role from
+                                1571 to 1585, when Akbar abandoned it due to a campaign
+                                in Punjab and was later completely abandoned in 1610.
+                                The name of the city is derived from the village</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Fatehpur Sikri','called Sikri which previously occupied the location. An Archaeological Survey of India (ASI) excavation from 1999 to 2000 indicated that there were housing, temples and commercial centres here before Akbar built his capital. The region was settled and ruled by Sakarwar Rajputs from the 7th to 16th century CE and was their stronghold until the Battle of Khanwa (1527) .')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Fatehpur Sikri')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Jaisalmer Fort -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="./assets/images/Jaisalmer Fort.jpg" alt="Jaisalmer Fort"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Jaisalmer Fort</h5>
+                            <p class="card-text">Jaisalmer Fort is situated in the city of Jaisalmer, in the Indian
+                                state of Rajasthan. It is one of the very few "living forts" in the world (such as
+                                Carcassonne, France), as nearly one fourth of the old city's population still resides
+                                within the fort.For the better part of its 860-year history, the fort was the city of
+                                Jaisalmer. The first settlements outside the fort walls, to accommodate the growing
+                                population of Jaisalmer fort. </p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Jaisalmer Fort','Legend has it that the fort was built by Rawal Jaisal, a Bhati Rajput, in 1156 CE.The story says that it superseded an earlier construction at Lodhruva, with which Jaisal was unsatisfied and thus, a new capital was established when Jaisal founded the city of Jaisalmer.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Jaisalmer Fort')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <!-- Qutub Minar -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="./assets/images/Qutub Minar.jpg" alt="Qutub Minar"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Qutub Minar</h5>
+                                <p class="card-text"> The Qutb Minar, also spelled Qutub Minar and Qutab Minar, is a
+                                    minaret and victory tower, built during the Delhi sultanate, and comprising the Qutb
+                                    complex, a UNESCO World Heritage Site in Mehrauli, South Delhi, India.It was mostly
+                                    built between 1199 and 1220, contains 399 steps, and is one of the most-frequented
+                                    heritage spots in the city. After defeating Prithviraj Chauhan, the last Hindu ruler
+                                    of Delhi.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Qutub Minar','The Qutb Minar was built over the ruins of the Lal Kot, the citadel of Dhillika.Qutub Minar was begun after the Quwwat-ul-Islam Mosque. Drawing references from their Ghurid homeland, Qutub-ud-Din Aibak and Shamsu’d-Din Iltutmish constructed a minar (minaret) at the south-eastern corner of the Quwwatu’l-Islam between 1199 and 1503.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Qutub Minar')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Taj Mahal (Agra) -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="./assets/images/Taj Mahal (Agra).jpg" alt="Taj Mahal (Agra)"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Taj Mahal (Agra)</h5>
+                                <p class="card-text">The Taj Mahal, is an ivory-white marble mausoleum on the right bank
+                                    of the river Yamuna in Agra, Uttar Pradesh, India. It was commissioned in 1631 by
+                                    the fifth Mughal emperor, Shah Jahan (1628–1658), to house the tomb of his beloved
+                                    wife, Mumtaz Mahal; it also houses the tomb of Shah Jahan himself. The tomb is the
+                                    centrepiece of a 17-hectare (42-acre) complex, which includes a mosque and a guest
+                                    house.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Taj Mahal','Construction of the mausoleum was completed in 1648, but work continued on other phases of the project for another five years. The first ceremony held at the mausoleum was an observance by Shah Jahan, on 6 February 1643, of the 12th anniversary of the death of Mumtaz Mahal. The Taj Mahal complex is believed to have been completed in its entirety in 1653 at a cost estimated at the time to be around ₹32 million, which in 2015 would be approximately ₹52.8 billion (US$827 million) ')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Taj Mahal (Agra)')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Mehrangarh Fort -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="./assets/images/Mehrangarh Fort.jpg" alt="Mehrangarh Fort"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Mehrangarh Fort</h5>
+                                <p class="card-text">Mehrangarh is a historic fort located in Jodhpur, Rajasthan, India.
+                                    It stands on a hilltop, rising about 122 m (400 ft) above the surrounding plains,and
+                                    the complex spans 1,200 acres (486 hectares). It was initially built around 1459 by
+                                    the Rajput ruler of Rathore clan Rao Jodha,though most of the existing structure is
+                                    from the 17th century built by his successors.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Mehrangarh Fort','Within its boundaries are several palaces known for their intricate carvings and expansive courtyards, a Chamunda Mataji Temple, as well as a museum that houses various relics. A winding road leads to and from the city below. The imprints of the impact of cannonballs fired by attacking armies of Jaipur can still be seen on the second gate. At the north-east of the fort is the chhatri of Kirat Singh Sodha, a soldier who fell on the spot defending Mehrangarh.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Mehrangarh Fort')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+    </main>
+
+    <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h4 class="mb-3" id="siteTitleFooter">Historical Monuments</h4>
+          <p id="siteTagline">Explore the World's Greatest Heritage</p>
+          <div class="social-links mt-3"><a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-twitter"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-instagram"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Home</a></li>
+            <li class="mb-2"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About</a>
+            </li>
+            <li class="mb-2"><a href="#zones" style="color: rgba(255,255,255,0.7); text-decoration: none;">Zones</a>
+            </li>
+            <li class="mb-2"><a href="gallery.html"
+                style="color: rgba(255,255,255,0.7); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>karachi,Pakistan</p>
+          <p><i class="fas fa-phone me-2"></i> 03178564324</p>
+          <p><i class="fas fa-envelope me-2"></i> ayeshariyaz2506e@aptechgdn.net</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center py-3">
+        <p class="mb-0" id="footerText">© 2024 Historical Monuments. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll to Top Button --> <button id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"> <i
+            class="fas fa-arrow-up"></i> </button>
+    <!-- Monument Details Modal -->
+    <div class="modal fade" id="monumentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="monumentModalTitle"></h5><button type="button"
+                        class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="monumentModalBody"></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div><!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="lightbox-close" onclick="closeLightbox()">×</span>
+        <div id="lightboxContent"></div>
+    </div><!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/eastzone.js"></script>
+</body>
+
+</html>

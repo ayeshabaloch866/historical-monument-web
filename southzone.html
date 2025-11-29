@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments Explorer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/eastzone.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Historical Monuments</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <!-- Zones Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="zonesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Zones
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="zonesDropdown">
+                            <li><a class="dropdown-item" href="northzone.html">North Zone</a></li>
+                            <li><a class="dropdown-item" href="Eastzone.html">East Zone</a></li>
+                            <li><a class="dropdown-item" href="westzone.html">West Zone</a></li>
+                            <li><a class="dropdown-item" href="southzone.html">South Zone</a></li>
+                            <li><a class="dropdown-item" href="pakistan.html">Pakistan Zone</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="Wonders.html">Wonders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br><br><br><br><br><br>
+    <!-- Main Cards -->
+    <main>
+        <!-- South Zone -->
+        <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-east">South Zone</span></h3>
+
+        <div class="row g-4 mb-5">
+            <!-- Rock-Hewn Churches -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="./assets/images/Lalibela Rock-Hewn Churches.jpg" alt="Rock-Hewn Churches"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Rock-Hewn Churches</h5>
+                        <p class="card-text">The eleven Rock-hewn Churches of Lalibela
+                            are monolithic churches located in the western Ethiopian
+                            Highlands near the town of Lalibela, named after the late-12th and early-13th century King
+                            Gebre Meskel Lalibela of the Zagwe dynasty,</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Rock-Hewn Churches','who commissioned the massive building project of 11 rock-hewn churches to recreate the holy city of Jerusalem in his own kingdom. ')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Rock-Hewn Churches')"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prambanan Temple-->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="./assets/images/Prambanan Temple.jpg" alt="Prambanan Temple"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Prambanan Temple</h5>
+                        <p class="card-text">In 1733, Cornelis Antonie Lons, a VOC employee, provided the first report
+                            on Prambanan temple in his journal. Lons was escorting Julius Frederick Coyett, a VOC
+                            commissioner of the northeast Java coast, to Kartasura, then the capital of Mataram, a
+                            powerful local Javanese kingdom. During his sojourn in Central Java, he had the opportunity
+                            to visit the ruins of Prambanan temple, which he described as.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Prambanan Temple','After the division of Mataram Sultanate in 1755, the temple ruins and the Opak River were used to demarcate the boundary between Yogyakarta and Surakarta Sultanates, which was adopted as the current border between Yogyakarta and the province of Central Java.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Prambanan Temple')"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!--Port Arthur Historic Site  -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="./assets/images/Port Arthur Historic Site.jpg" alt="Port Arthur Historic Site"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Port Arthur Historic Site</h5>
+                        <p class="card-text">Port Arthur Historic Site in Tasmania, Australia, is a World
+                            Heritage-listed convict settlement that stands as a significant but complex part of
+                            Australian history, blending beautiful landscapes with the grim reality of its past as a
+                            brutal penal colony. Established in 1830, the site features over 30 preserved buildings,
+                            ruins, and manicured grounds that serve as a chronicle of the harsh lives of convicts,
+                            soldiers, and free settlers. </p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Port Arthur Historic Site','Today, it is a popular tourist destination offering a mix of historical interpretation through tours, interactive exhibitions, and scenic experiences like a harbor cruise. ')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Port Arthur Historic Site')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <!-- Table Mountain -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="./assets/images/Table Mountain.jpg" alt="Table Mountain "
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Table Mountain</h5>
+                            <p class="card-text">Table Mountain is a flat-topped mountain forming a prominent landmark
+                                overlooking the city of Cape Town in South Africa. It is a significant tourist
+                                attraction, with many visitors using the cableway or hiking to the top. The mountain has
+                                8,200 plant species, of which around 80% are fynbos.Table Mountain is an iconic,
+                                flat-topped peak overlooking Cape Town, South Africa. </p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Quito Historic Centre','Table Mountain is home to a large array of mostly endemic fauna and flora.[6] Its top elevates about 1,000 m above the surrounding city, making the popular hike upwards on a large variety of different, often steep and rocky pathways a serious mountain tour which requires fitness, preparation and hiking equipment. ')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Table Mountain')"><i class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Quito Historic Centre -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="./assets/images/Quito Historic Centre.jpg" alt="Quito Historic Centre"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Quito Historic Centre</h5>
+                            <p class="card-text">Quito's historic center is one of the largest and best-preserved
+                                colonial city centers in the Americas, recognized as one of the first UNESCO World
+                                Heritage Sites in 1978. It features stunning architecture from the colonial period,
+                                including the Metropolitan Cathedral in Plaza Grande, the Church of San Francisco, and
+                                the enormous Basilica del Voto Nacional.</p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Quito Historic Centre','Visitors can also explore Plaza de la Independencia, the lively La Ronda street with its artisan shops, and climb El Panecillo hill for panoramic city views. ')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Quito Historic Centre')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sydney Opera House -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card monument-card">
+                        <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                            <img src="./assets/images/Sydney Opera House.jpg" alt="Sydney Opera House"
+                                style="height:100%;width:100%;object-fit:cover;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Sydney Opera House</h5>
+                            <p class="card-text">The Sydney Opera House is a multi-venue performing arts centre in
+                                Sydney, New South Wales, Australia. Located on the foreshore of Sydney Harbour, it is
+                                widely regarded as one of the world's most famous and distinctive buildings, and a
+                                masterpiece of 20th-century architecture.The government's decision to build Utzon's
+                                design is often overshadowed. </p>
+                            <button class="btn btn-primary"
+                                onclick="showMonumentDetails('Sydney Opera House','The building and its surrounds occupy the whole of Bennelong Point on Sydney Harbour, between Sydney Cove and Farm Cove, adjacent to the Sydney central business district and the Royal Botanic Garden, and near to the Sydney Harbour Bridge.')">Read
+                                More</button>
+                            <button class="btn btn-outline-primary ms-2"
+                                onclick="downloadDescription('Sydney Opera House')"><i
+                                    class="fas fa-download"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <!-- Kilwa Kisiwani -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/Kilwa Kisiwani Ruins.jpg" alt="Kilwa Kisiwani"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Kilwa Kisiwani</h5>
+                                <p class="card-text">Kilwa Kisiwani ('Kilwa Island') is an island,
+                                    national historic site, and hamlet community located in the
+                                    township of Kilwa Masoko, the district seat of Kilwa District
+                                    in the Tanzanian region of Lindi in southern Tanzania.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Kilwa Kisiwani', 'Kilwa Kisiwani is the largest of the nine hamlets in the town of Kilwa Masoko and is also the least populated hamlet in the township with around 1,150 residents.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Kilwa Kisiwani')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Union Buildings  -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/Union Buildings.jpg" alt="Union Buildings"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Union Buildings</h5>
+                                <p class="card-text">The Union Buildings (Afrikaans: Uniegebou)
+                                    form the official seat of the South African Government and
+                                    also house the offices of the President of South Africa.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Union Buildings', 'The imposing buildings are located in Pretoria, atop Meintjeskop at the northern end of Arcadia, close to historic Church Square.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Union Buildings')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voortrekker Monument -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card monument-card">
+                            <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                                <img src="assets/images/The Voortrekker Monument.jpg" alt="Voortrekker Monument"
+                                    style="height:100%;width:100%;object-fit:cover;">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Voortrekker Monument</h5>
+                                <p class="card-text">The Voortrekker Monument is located just
+                                    south of Pretoria in South Africa. The granite structure
+                                    is located on a hilltop, and was raised to commemorate the
+                                    Voortrekkers who left the Cape Colony between 1835 and 1854.
+                                    It was designed by the architect Gerard Moerdijk.</p>
+                                <button class="btn btn-primary"
+                                    onclick="showMonumentDetails('Voortrekker Monument', 'On 8 July 2011, the Voortrekker Monument was declared a National Heritage Site by the South African Heritage Resource Agency.')">Read
+                                    More</button>
+                                <button class="btn btn-outline-primary ms-2"
+                                    onclick="downloadDescription('Voortrekker Monument')"><i
+                                        class="fas fa-download"></i></button>
+                            </div>
+                        </div>
+                    </div>
+    </main>
+
+    <!-- Footer -->
+   <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h4 class="mb-3" id="siteTitleFooter">Historical Monuments</h4>
+          <p id="siteTagline">Explore the World's Greatest Heritage</p>
+          <div class="social-links mt-3"><a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-twitter"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-instagram"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Home</a></li>
+            <li class="mb-2"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About</a>
+            </li>
+            <li class="mb-2"><a href="#zones" style="color: rgba(255,255,255,0.7); text-decoration: none;">Zones</a>
+            </li>
+            <li class="mb-2"><a href="gallery.html"
+                style="color: rgba(255,255,255,0.7); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>karachi,Pakistan</p>
+          <p><i class="fas fa-phone me-2"></i> 03178564324</p>
+          <p><i class="fas fa-envelope me-2"></i> ayeshariyaz2506e@aptechgdn.net</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center py-3">
+        <p class="mb-0" id="footerText">© 2024 Historical Monuments. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll to Top Button --> <button id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"> <i
+            class="fas fa-arrow-up"></i> </button>
+    <!-- Monument Details Modal -->
+    <div class="modal fade" id="monumentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="monumentModalTitle"></h5><button type="button"
+                        class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="monumentModalBody"></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div><!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="lightbox-close" onclick="closeLightbox()">×</span>
+        <div id="lightboxContent"></div>
+    </div><!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/eastzone.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Monuments Explorer</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Historical Monuments</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <!-- Zones Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="zonesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Zones
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="zonesDropdown">
+                            <li><a class="dropdown-item" href="northzone.html">North Zone</a></li>
+                            <li><a class="dropdown-item" href="Eastzone.html">East Zone</a></li>
+                            <li><a class="dropdown-item" href="westzone.html">West Zone</a></li>
+                            <li><a class="dropdown-item" href="southzone.html">South Zone</a></li>
+                            <li><a class="dropdown-item" href="pakistan.html">Pakistan Zone</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="wonders.html">Wonders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br><br><br><br><br><br><br>
+    <section>
+        <h3 class="text-center mb-4" data-aos="fade-up"><span class="zone-badge zone-north">Pakistan Zone</span></h3>
+
+        <div class="row g-4 mb-5">
+            <!-- Badshahi Mosque (Lahore) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/badshahi mosque.jpg" alt="Badshahi Mosque"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Badshahi Mosque (Lahore)</h5>
+                        <p class="card-text">Built by Emperor Aurangzeb in 1673, this grand Mughal mosque is famous for
+                            its red sandstone and vast courtyard that can hold thousands of worshippers.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Badshahi Mosque', 'Built by Emperor Aurangzeb in 1673, this grand Mughal mosque is famous for its red sandstone and vast courtyard that can hold thousands of worshippers.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Badshahi Mosque')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lahore Fort (Shahi Qila) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Lahore Fort.jpg" alt="Lahore Fort"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Lahore Fort (Shahi Qila)</h5>
+                        <p class="card-text">A UNESCO World Heritage Site, this fort was expanded by Mughal emperors and
+                            showcases stunning marble palaces and mosaic walls.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Lahore Fort', 'A UNESCO World Heritage Site, this fort was expanded by Mughal emperors and showcases stunning marble palaces and mosaic walls.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Lahore Fort')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Minar-e-Pakistan -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Minar-e-Pakistan 1.jpg" alt="Minar-e-Pakistan"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Minar-e-Pakistan</h5>
+                        <p class="card-text">Constructed in 1968, it marks the site where the Pakistan Resolution was
+                            passed in 1940 — a symbol of Pakistan’s independence movement.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Minar-e-Pakistan', 'Constructed in 1968, it marks the site where the Pakistan Resolution was passed in 1940 — a symbol of Pakistan’s independence movement.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Minar-e-Pakistan')"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Shalimar Gardens (Lahore) -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Shalimar Gardens (Lahore).jpg" alt="Shalimar Gardens"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Shalimar Gardens (Lahore)</h5>
+                        <p class="card-text">Built by Shah Jahan in 1641, these terraced gardens reflect classic Mughal
+                            landscaping and water architecture.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Shalimar Gardens', 'Built by Shah Jahan in 1641, these terraced gardens reflect classic Mughal landscaping and water architecture.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Shalimar Gardens')"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rohtas Fort (Jhelum) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Rohtas Fort (Jhelum).jpg" alt="Rohtas Fort"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Rohtas Fort (Jhelum)</h5>
+                        <p class="card-text">Built by Sher Shah Suri in the 16th century, this massive fort was a
+                            defensive masterpiece and is now a UNESCO World Heritage Site.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Rohtas Fort', 'Built by Sher Shah Suri in the 16th century, this massive fort was a defensive masterpiece and is now a UNESCO World Heritage Site.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Rohtas Fort')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Derawar Fort (Bahawalpur) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Derawar Fort (Bahawalpur).jpg" alt="Derawar Fort"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Derawar Fort (Bahawalpur)</h5>
+                        <p class="card-text">A gigantic square fort with 40 bastions, located in the Cholistan Desert,
+                            built in the 9th century and later rebuilt by the Abbasi rulers.</p>
+                        <button class="btn btn-primary"
+                            onclick="showMonumentDetails('Derawar Fort', 'A gigantic square fort with 40 bastions, located in the Cholistan Desert, built in the 9th century and later rebuilt by the Abbasi rulers.')">Read
+                            More</button>
+                        <button class="btn btn-outline-primary ms-2" onclick="downloadDescription('Derawar Fort')"><i
+                                class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Noor Mahal (Bahawalpur) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Noor Mahal (Bahawalpur).jpg" alt="Noor Mahal"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Noor Mahal (Bahawalpur)</h5>
+                        <p class="card-text">A palace built in 1872 by Nawab Sadiq Muhammad Khan IV, it showcases a mix
+                            of Italian and Islamic architectural styles.</p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Noor Mahal (Bahawalpur)',
+                    'A palace built in 1872 by Nawab Sadiq Muhammad Khan IV, it showcases a mix of Italian and Islamic architectural styles.'
+                )">
+                            Read More
+                        </button>
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Noor Mahal (Bahawalpur)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Faisal Mosque (Islamabad) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Faisal Mosque (Islamabad).jpg" alt="Faisal Mosque"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Faisal Mosque (Islamabad)</h5>
+                        <p class="card-text">
+                            Pakistan’s largest mosque, designed by Turkish architect Vedat Dalokay — famous for its
+                            massive triangular prayer hall and tent-like structure.
+                        </p>
+
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Faisal Mosque (Islamabad)',
+                    'The Faisal Mosque, completed in 1986 and funded by King Faisal of Saudi Arabia, is Pakistan’s largest mosque. Its unique design features an Arab Bedouin desert tent–inspired structure, four 260-foot minarets, a vast marble courtyard, and a prayer hall that can accommodate tens of thousands of worshippers.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Faisal Mosque (Islamabad)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Quaid-e-Azam Mausoleum (Karachi) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Quaid-e-Azam Mausoleum (Karachi).jpg" alt="Quaid-e-Azam Mausoleum"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Quaid-e-Azam Mausoleum (Karachi)</h5>
+                        <p class="card-text">
+                            The white marble tomb of Muhammad Ali Jinnah, Pakistan’s founder — an iconic national
+                            symbol.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Quaid-e-Azam Mausoleum (Karachi)',
+                    'The Quaid-e-Azam Mausoleum, completed in 1970, is the resting place of Muhammad Ali Jinnah, the founder of Pakistan. Constructed with pure white marble, the mausoleum features a cubic design, large arches, and a peaceful interior illuminated by a crystal chandelier gifted by China. It stands as one of Karachi’s most iconic landmarks representing dignity, unity, and national pride.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Quaid-e-Azam Mausoleum (Karachi)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mohatta Palace (Karachi) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Mohatta Palace (Karachi).jpg" alt="Mohatta Palace"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Mohatta Palace (Karachi)</h5>
+                        <p class="card-text">
+                            Built in 1927, this Indo-Islamic style palace now serves as a museum of arts and heritage.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Mohatta Palace (Karachi)',
+                    'Mohatta Palace, built in 1927 by businessman Shivratan Mohatta, is a masterpiece of Indo-Islamic and Rajput architecture. Constructed from pink Jodhpur stone and yellow Gizri stone, the palace features domes, balconies, intricate jharokas, and beautifully carved windows. Today, it functions as a major museum showcasing art, culture, and historical exhibitions, making it one of Karachi’s most visited heritage sites.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Mohatta Palace (Karachi)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Makli Necropolis (Thatta) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Makli Necropolis (Thatta).jpg" alt="Makli Necropolis"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Makli Necropolis (Thatta)</h5>
+                        <p class="card-text">
+                            One of the largest cemeteries in the world, with beautifully carved tombs of rulers, saints,
+                            and scholars (UNESCO Site).
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Makli Necropolis (Thatta)',
+                    'Makli Necropolis, a UNESCO World Heritage Site, is one of the largest and oldest graveyards in the world, spanning nearly 10 square kilometers. It contains the ornately decorated tombs of rulers, saints, scholars, and soldiers from the 14th to the 18th century. The site is famous for its beautifully carved sandstone graves, domed mausoleums, intricate geometric patterns, and inscriptions reflecting Sindh’s rich architectural heritage.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Makli Necropolis (Thatta)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shah Jahan Mosque (Thatta) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Shah Jahan Mosque (Thatta).jpg" alt="Shah Jahan Mosque"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Shah Jahan Mosque (Thatta)</h5>
+                        <p class="card-text">
+                            Built in the 17th century by Mughal Emperor Shah Jahan, it’s known for its perfect acoustics
+                            and intricate blue tile work.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Shah Jahan Mosque (Thatta)',
+                    'The Shah Jahan Mosque, gifted by Mughal Emperor Shah Jahan in 1647, is a masterpiece of Indo-Islamic architecture. It is renowned for its flawless acoustics—where a whisper at one end can be heard clearly at the other—and for its stunning blue, white, and turquoise glazed tiles. The mosque contains more than 90 domes and is unique for its symmetry, geometric patterns, and the absence of minarets, making it one of the most beautiful historical sites in Pakistan.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Shah Jahan Mosque (Thatta)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Taxila Ruins (Punjab) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Taxila Ruins (Punjab).jpg" alt="Taxila Ruins"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Taxila Ruins (Punjab)</h5>
+                        <p class="card-text">
+                            Ancient Buddhist and Gandhara civilization ruins — once a hub of learning and culture
+                            (UNESCO Site).
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Taxila Ruins (Punjab)',
+                    'The Taxila Ruins, a UNESCO World Heritage Site, date back to the Gandhara civilization and were once a major center of Buddhist learning, art, and culture. The site includes monasteries, stupas, ancient universities, sculptures, and archaeological remains spanning over 1,000 years. Key areas include Dharmarajika Stupa, Jaulian Monastery, and Sirkap city — all showcasing the rich spiritual and architectural history of ancient Pakistan.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Taxila Ruins (Punjab)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Takht-i-Bahi Monastery (Mardan, KPK) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Takht-i-Bahi Monastery (Mardan, KPK).jpg" alt="Takht-i-Bahi Monastery"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Takht-i-Bahi Monastery (Mardan, KPK)</h5>
+                        <p class="card-text">
+                            A 1st-century Buddhist monastery complex, well-preserved and famous for its stone carvings.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Takht-i-Bahi Monastery (Mardan, KPK)',
+                    'Takht-i-Bahi, a UNESCO World Heritage Site, is a remarkably well-preserved Buddhist monastery dating back to the 1st century CE. Built on a hilltop, it includes meditation cells, assembly halls, stupas, and residential areas used by monks. Its elevated location protected it from invasions, allowing its stone architecture and carvings to remain intact. It is considered one of the finest surviving examples of Gandhara-era monastic complexes.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Takht-i-Bahi Monastery (Mardan, KPK)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bala Hissar Fort (Peshawar) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Bala Hissar Fort (Peshawar).jpg" alt="Bala Hissar Fort"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Bala Hissar Fort (Peshawar)</h5>
+                        <p class="card-text">
+                            Built by the Durrani Empire, this fort has served as a royal residence and military
+                            stronghold.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Bala Hissar Fort (Peshawar)',
+                    'Bala Hissar Fort, originally built by the Durrani Empire in the 18th century, is one of Peshawar’s most iconic historical landmarks. The fort has served multiple roles throughout history — as a royal residence, a military headquarters, and a defensive fortress overseeing the Khyber Pass route. Its high walls, strategic hilltop location, and massive gateways reflect centuries of regional power struggles and architectural evolution.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Bala Hissar Fort (Peshawar)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Katas Raj Temples (Chakwal) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Katas Raj Temples (Chakwal)1.jpg" alt="Katas Raj Temples"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Katas Raj Temples (Chakwal)</h5>
+                        <p class="card-text">
+                            An ancient Hindu temple complex built around a sacred pond, dating back thousands of years.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Katas Raj Temples (Chakwal)',
+                    'Katas Raj Temples is an ancient Hindu temple complex situated around a sacred pond, historically associated with the Pandavas from the Mahabharata. The temples, dating back several centuries, showcase intricate stone carvings, shikharas (spires), and a unique architectural style. The site has religious significance, attracting pilgrims and tourists, and forms part of Pakistan’s rich cultural and historical heritage.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Katas Raj Temples (Chakwal)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Hiran Minar (Sheikhupura) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Hiran Minar (Sheikhupura).jpg" alt="Hiran Minar"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Hiran Minar (Sheikhupura)</h5>
+                        <p class="card-text">
+                            Built by Emperor Jahangir in memory of his pet deer “Mansraj,” surrounded by a beautiful
+                            water tank.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Hiran Minar (Sheikhupura)',
+                    'Hiran Minar, constructed in the early 17th century by Mughal Emperor Jahangir, is a unique monument built in memory of his beloved pet antelope, Mansraj. The site features a tall minaret at the center of a large water tank, surrounded by a beautifully landscaped garden. The design reflects Mughal architectural elegance and serves as a serene spot, combining historical significance with natural beauty.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Hiran Minar (Sheikhupura)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Chaukhandi Tombs (Karachi outskirts) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Chaukhandi Tombs (Karachi outskirts).jpg" alt="Chaukhandi Tombs"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Chaukhandi Tombs (Karachi outskirts)</h5>
+                        <p class="card-text">
+                            A historic necropolis with sandstone tombs intricately carved in Sindhi and Balochi styles.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Chaukhandi Tombs (Karachi outskirts)',
+                    'Chaukhandi Tombs, located on the outskirts of Karachi, is an ancient necropolis dating back to the 15th-18th centuries. The site contains over 500 sandstone tombs adorned with intricate carvings, geometric patterns, and Sindhi-Balochi motifs. Each tomb has a unique architectural style reflecting the social and cultural identity of the region’s past rulers and elite families. It is a remarkable example of funerary art in Pakistan.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Chaukhandi Tombs (Karachi outskirts)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Altit Fort (Hunza) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Altit Fort (Hunza).jpg" alt="Altit Fort"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Altit Fort (Hunza)</h5>
+                        <p class="card-text">
+                            A 900-year-old fort in Hunza Valley, restored to preserve the ancient traditions and
+                            architecture of the region.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Altit Fort (Hunza)',
+                    'Altit Fort, over 900 years old, is one of the oldest surviving forts in the Hunza Valley. Carefully restored, it showcases the traditional architecture, wooden balconies, intricate carvings, and the cultural heritage of the Hunza people. The fort stands as a symbol of the region’s history and offers insight into the life and traditions of the local rulers across centuries.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Altit Fort (Hunza)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Baltit Fort (Hunza) -->
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card monument-card">
+                    <div style="height:250px;width:100%;overflow:hidden;border-radius:8px;">
+                        <img src="assets/images/Baltit Fort (Hunza).jpg" alt="Baltit Fort"
+                            style="height:100%;width:100%;object-fit:cover;">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Baltit Fort (Hunza)</h5>
+                        <p class="card-text">
+                            Over 700 years old, this fort combines Tibetan and local architecture, perched high above
+                            Karimabad.
+                        </p>
+                        <button class="btn btn-primary" onclick="showMonumentDetails(
+                    'Baltit Fort (Hunza)',
+                    'Baltit Fort, dating back over 700 years, is a historic fortress located above Karimabad in Hunza Valley. The fort’s architecture reflects a fusion of Tibetan and local building styles, with timbered balconies, stone walls, and intricate carvings. Restored meticulously, it now serves as a museum showcasing Hunza’s cultural heritage and offers panoramic views of the valley, mountains, and surrounding villages.'
+                )">
+                            Read More
+                        </button>
+
+                        <button class="btn btn-outline-primary ms-2"
+                            onclick="downloadDescription('Baltit Fort (Hunza)')">
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h4 class="mb-3" id="siteTitleFooter">Historical Monuments</h4>
+          <p id="siteTagline">Explore the World's Greatest Heritage</p>
+          <div class="social-links mt-3"><a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-facebook-f"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-twitter"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-instagram"></i></a> <a href="#" target="_blank" rel="noopener noreferrer"><i
+                class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Home</a></li>
+            <li class="mb-2"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About</a>
+            </li>
+            <li class="mb-2"><a href="#zones" style="color: rgba(255,255,255,0.7); text-decoration: none;">Zones</a>
+            </li>
+            <li class="mb-2"><a href="gallery.html"
+                style="color: rgba(255,255,255,0.7); text-decoration: none;">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Contact Info</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>karachi,Pakistan</p>
+          <p><i class="fas fa-phone me-2"></i> 03178564324</p>
+          <p><i class="fas fa-envelope me-2"></i> ayeshariyaz2506e@aptechgdn.net</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center py-3">
+        <p class="mb-0" id="footerText">© 2024 Historical Monuments. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+    <!-- Scroll to Top Button --> <button id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"> <i
+            class="fas fa-arrow-up"></i> </button>
+    <!-- Monument Details Modal -->
+    <div class="modal fade" id="monumentModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="monumentModalTitle"></h5><button type="button"
+                        class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="monumentModalBody"></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div><!-- Lightbox -->
+    <div class="lightbox" id="lightbox"><span class="lightbox-close" onclick="closeLightbox()">×</span>
+        <div id="lightboxContent"></div>
+    </div><!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/eastzone.js"></script>
+</body>
+
+</html>
