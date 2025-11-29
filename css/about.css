@@ -175,6 +175,37 @@
       transform: translateY(-8px) scale(1.03);
       box-shadow: 0 20px 40px rgba(0,0,0,0.18), 0 0 30px rgba(181,159,107,0.18);
     }
+    /* ---------- HERO RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 15px 40px; 
+    clip-path: polygon(0 0,100% 0,100% 100%,0 100%); 
+  }
+
+  .hero h1 {
+    font-size: 1.6rem; 
+    text-align: center;
+  }
+
+  .hero p.lead {
+    font-size: 0.95rem;
+    max-width: 100%;
+    text-align: center;
+    margin: 0 auto 20px;
+  }
+
+  .hero .hero-card {
+    margin-top: 20px;
+    padding: 20px;
+  }
+
+  .hero .d-flex.gap-3 {
+    flex-direction: column; 
+    gap: 10px;
+    align-items: center;
+  }
+}
+
 
     /* ---------- ABOUT CARDS ---------- */
     .about-card {
@@ -328,3 +359,28 @@ footer a:hover {
     .muted { color: rgba(45,43,50,0.65); }
     .mb-40 { margin-bottom: 40px; 
     }
+/* ---------- FOOTER RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  footer {
+    padding: 2rem 15px; 
+    text-align: center; 
+  }
+
+  footer .footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; 
+  }
+
+  footer a {
+    display: inline-block;
+    margin: 5px 0;
+  }
+
+  footer .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+}
